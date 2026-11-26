@@ -1,0 +1,31 @@
+# Onibex OneConnect — Database Platform
+
+MariaDB schemas and seed data for the OneConnect platform. Part of the **Onibex OneConnect** platform.
+
+## Role
+
+MariaDB database platform assets (schemas and scripts) for the Onibex OneConnect platform.
+
+## Build
+
+```bash
+docker build -t oneconnect-database .
+```
+
+## Deployment
+
+Designed to run on **Kubernetes** as part of the OneConnect platform. See the documentation hub (below) for the Helm charts / manifests and configuration.
+
+## Tech stack
+
+- MariaDB
+
+## Documentation
+
+See the OneConnect documentation hub: https://github.com/onibex/oneconnect-docs
+
+## License
+
+Source-available under [LICENSE.md](LICENSE.md) — dual **PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0**. Read, study and evaluate freely; **commercial or production use requires a commercial license** (see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) · `contact@onibex.com`). Third-party dependencies keep their own licenses — see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+© 2026 Onibex, LLC — https://onibex.com
