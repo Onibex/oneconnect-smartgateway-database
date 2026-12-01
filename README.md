@@ -12,6 +12,18 @@ MariaDB database platform assets (schemas and scripts) for the Onibex OneConnect
 docker build -t oneconnect-database .
 ```
 
+## Demo data
+
+`sql/demo/04-builder-rows.sql` holds the sample rows of the docker-compose deployment: a workspace, the
+"Default Local Kafka" connection, Ask SAP, SAP OTel Bridge and Kafka Connect. They are **not** loaded by
+default, because on Kubernetes no Secret backs that connection. To load them on a fresh volume, set this
+on the database container:
+
+```yaml
+environment:
+  ONECONNECT_DEMO_DATA: "true"
+```
+
 ## Deployment
 
 Designed to run on **Kubernetes** as part of the OneConnect platform. See the documentation hub (below) for the Helm charts / manifests and configuration.
