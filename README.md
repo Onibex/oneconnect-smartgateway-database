@@ -12,6 +12,15 @@ MariaDB database platform assets (schemas and scripts) for the Onibex OneConnect
 docker build -t oneconnect-database .
 ```
 
+The Dockerfile uses `COPY --chmod`, which needs **BuildKit**. BuildKit is the default builder of Docker Desktop
+and of Docker Engine 23.0 and later. With an older engine, or with the legacy builder turned on
+(`DOCKER_BUILDKIT=0`), the build stops at that step with `the --chmod option requires BuildKit`. Build with
+BuildKit instead:
+
+```bash
+DOCKER_BUILDKIT=1 docker build -t oneconnect-database .
+```
+
 ## Demo data
 
 `sql/demo/04-builder-rows.sql` holds the sample rows of the docker-compose deployment: a workspace, the
